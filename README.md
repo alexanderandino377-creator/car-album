@@ -1,6 +1,6 @@
-# API de Películas (FastAPI + JSON)
+# API de Coches (FastAPI + Supabase / PostgreSQL)
 
-API REST desarrollada con **FastAPI** que permite gestionar un catálogo de películas almacenado de forma persistente en un archivo local (`peliculas.json`).
+API REST desarrollada con **FastAPI** para gestionar un catálogo de coches conectado a **Supabase** (PostgreSQL con `psycopg` y `python-dotenv`).
 
 ## Requisitos e instalación
 
@@ -8,4 +8,5 @@ API REST desarrollada con **FastAPI** que permite gestionar un catálogo de pel�
    ```bash
    python -m venv .venv
    source .venv/bin/activate        # Linux / macOS
+   source .venv/Scripts/activate    # Git Bash (Windows)
    .venv\Scripts\Activate.ps1       # Windows (PowerShell)
